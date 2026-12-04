@@ -1,0 +1,14 @@
+# This example only makes sense on ESP32-P4 (two USB-OTG peripherals)
+CONFIG_IDF_TARGET="esp32p4"
+
+# TinyUSB device (HS port): one CDC-ACM interface
+CONFIG_TINYUSB_CDC_ENABLED=y
+CONFIG_TINYUSB_CDC_COUNT=1
+
+# USB Host (FS port)
+CONFIG_USB_HOST_HUBS_SUPPORTED=y
+CONFIG_USB_HOST_CONTROL_TRANSFER_MAX_SIZE=1024
+
+# Keep the console on UART so neither USB port is used by the console
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y

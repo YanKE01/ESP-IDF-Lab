@@ -54,6 +54,7 @@ idf_versions:
 
   release-v6.1:
     esp32p4:
+      - examples/usb/general/dual_port_host_device
       - examples/usb/host/signal_quality_test
 
     esp32s31:
